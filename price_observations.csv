@@ -1,0 +1,19 @@
+product_name,category,unit,currency,price,city,source,observed_at,fetched_at
+Rice,Grocery,kg,INR,60.94,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:50
+Wheat,Grocery,kg,INR,54.85,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:50
+Milk,Grocery,litre,INR,54.3,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:50
+Onion,Vegetable,kg,INR,40.03,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:50
+Tomato,Vegetable,kg,INR,29.87,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:50
+Petrol,Fuel,litre,INR,100.63,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:50
+Diesel,Fuel,litre,INR,88.71,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:50
+Rice,Grocery,kg,INR,60.85,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:55
+Wheat,Grocery,kg,INR,53.94,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:55
+Milk,Grocery,litre,INR,54.22,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:55
+Onion,Vegetable,kg,INR,39.7,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:55
+Tomato,Vegetable,kg,INR,30.21,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:55
+Petrol,Fuel,litre,INR,103.46,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:55
+Diesel,Fuel,litre,INR,87.81,Bengaluru,SIMULATION,2025-10-04,2025-10-04T16:25:55
+1 INR to USD,Currency,exchange_rate,INR,0.0,Bengaluru,ExchangeRateAPI,2025-10-04,2025-10-04T16:40:33
+1 INR to EUR,Currency,exchange_rate,INR,0.0,Bengaluru,ExchangeRateAPI,2025-10-04,2025-10-04T16:40:33
+1 INR to GBP,Currency,exchange_rate,INR,0.0,Bengaluru,ExchangeRateAPI,2025-10-04,2025-10-04T16:40:33
+1 INR to JPY,Currency,exchange_rate,INR,0.0,Bengaluru,ExchangeRateAPI,2025-10-04,2025-10-04T16:40:33
